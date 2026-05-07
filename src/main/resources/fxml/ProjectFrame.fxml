@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.project.controller.ProjectController">
+
+    <center>
+        <VBox spacing="10">
+
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <HBox spacing="10">
+
+                <TextField fx:id="txtSzukaj"
+                           prefWidth="250"/>
+
+                <Button text="Szukaj"
+                        onAction="#onActionBtnSzukaj"/>
+
+                <Label text="Rozmiar strony:"/>
+
+                <ChoiceBox fx:id="cbPageSizes"
+                           prefWidth="80"/>
+
+                <Button text="Dodaj"
+                        onAction="#onActionBtnDodaj"/>
+                        
+                <Button text="Usuń"
+        				onAction="#onActionBtnUsun"/>
+
+            </HBox>
+
+            <HBox spacing="10" alignment="CENTER">
+            
+
+                <Button fx:id="btnPierwsza"
+                        text="|◄"
+                        onAction="#onActionBtnPierwsza"/>
+
+                <Button fx:id="btnWstecz"
+                        text="◄"
+                        onAction="#onActionBtnWstecz"/>
+
+                <Label fx:id="lblPageNo" text="strona 1"/>
+
+                <Button fx:id="btnDalej"
+                        text="►"
+                        onAction="#onActionBtnDalej"/>
+
+                <Button fx:id="btnOstatnia"
+                        text="►|"
+                        onAction="#onActionBtnOstatnia"/>
+
+            </HBox>
+
+            <TableView fx:id="tblProjekt"
+           				onMouseClicked="#onMouseClickedTblProjekt"
+                       prefHeight="500">
+
+                <columns>
+
+                    <TableColumn fx:id="colId"
+                                 text="Id"
+                                 prefWidth="70"/>
+
+                    <TableColumn fx:id="colNazwa"
+                                 text="Nazwa"
+                                 prefWidth="200"/>
+
+                    <TableColumn fx:id="colOpis"
+                                 text="Opis"
+                                 prefWidth="300"/>
+
+                    <TableColumn fx:id="colDataCzasUtworzenia"
+                                 text="Data utworzenia"
+                                 prefWidth="180"/>
+
+                    <TableColumn fx:id="colDataOddania"
+                                 text="Data oddania"
+                                 prefWidth="150"/>
+
+                </columns>
+
+            </TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

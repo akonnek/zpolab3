@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.project.controller.ProjektDialogController"
+      spacing="10"
+      alignment="CENTER_LEFT">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Nazwa projektu"/>
+
+    <TextField fx:id="txtNazwa"
+               prefWidth="300"/>
+
+    <Label text="Opis"/>
+
+    <TextArea fx:id="txtOpis"
+              prefHeight="150"
+              prefWidth="300"/>
+
+    <Label text="Data oddania"/>
+
+    <DatePicker fx:id="dpDataOddania"/>
+
+    <HBox spacing="10">
+
+        <Button text="Zapisz"
+                onAction="#onActionBtnZapisz"/>
+
+        <Button text="Anuluj"
+                onAction="#onActionBtnAnuluj"/>
+
+    </HBox>
+
+</VBox>
